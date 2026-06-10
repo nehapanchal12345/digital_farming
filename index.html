@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Farming System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🌾 Digital Farming System</h1>
+                <p>Smart Agricultural Management </p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav-tabs">
+            <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+            <button class="nav-btn" data-tab="info">Project Info</button>
+            <button class="nav-btn" data-tab="components">Components</button>
+        </nav>
+
+        <!-- Dashboard Tab -->
+        <section id="dashboard" class="tab-content active">
+            <div class="dashboard-grid">
+                <!-- Sensor Cards -->
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <h3>🌱 Soil Moisture</h3>
+                        <span class="sensor-icon">💧</span>
+                    </div>
+                    <div class="sensor-value" id="soil-moisture">65%</div>
+                    <div class="sensor-bar">
+                        <div class="sensor-fill" id="soil-fill" style="width: 65%"></div>
+                    </div>
+                    <p class="sensor-status">Status: <span id="soil-status">Good</span></p>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <h3>💨 Humidity</h3>
+                        <span class="sensor-icon">☁️</span>
+                    </div>
+                    <div class="sensor-value" id="humidity">72%</div>
+                    <div class="sensor-bar">
+                        <div class="sensor-fill" id="humidity-fill" style="width: 72%"></div>
+                    </div>
+                    <p class="sensor-status">Status: <span id="humidity-status">Optimal</span></p>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <h3>🌡️ Temperature</h3>
+                        <span class="sensor-icon">🔥</span>
+                    </div>
+                    <div class="sensor-value" id="temperature">28°C</div>
+                    <div class="sensor-bar">
+                        <div class="sensor-fill" id="temp-fill" style="width: 70%"></div>
+                    </div>
+                    <p class="sensor-status">Status: <span id="temp-status">Normal</span></p>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <h3>💧 Water Level</h3>
+                        <span class="sensor-icon">🚰</span>
+                    </div>
+                    <div class="sensor-value" id="water-level">80%</div>
+                    <div class="sensor-bar">
+                        <div class="sensor-fill" id="water-fill" style="width: 80%"></div>
+                    </div>
+                    <p class="sensor-status">Status: <span id="water-status">Full</span></p>
+                </div>
+            </div>
+
+            <!-- Control Panel -->
+            <div class="control-section">
+                <h2>🎮 Control Panel</h2>
+                <div class="control-buttons">
+                    <button class="btn btn-primary" id="pump-btn">
+                        <span class="btn-text">Start Water Pump</span>
+                        <span class="btn-status">OFF</span>
+                    </button>
+                    <button class="btn btn-secondary" id="auto-btn">
+                        <span class="btn-text">Auto Mode</span>
+                        <span class="btn-status">OFF</span>
+                    </button>
+                    <button class="btn btn-danger" id="alert-btn">View Alerts</button>
+                </div>
+            </div>
+
+            <!-- Alerts Section -->
+            <div class="alerts-section">
+                <h2>🔔 Alerts & Notifications</h2>
+                <div class="alerts-container" id="alerts-container">
+                    <div class="alert-item alert-success">
+                        <span class="alert-icon">✓</span>
+                        <div class="alert-content">
+                            <p class="alert-title">System Running</p>
+                            <p class="alert-time">Just now</p>
+                        </div>
+                    </div>
+                    <div class="alert-item alert-info">
+                        <span class="alert-icon">ℹ</span>
+                        <div class="alert-content">
+                            <p class="alert-title">Soil Moisture Normal</p>
+                            <p class="alert-time">5 minutes ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Status -->
+            <div class="status-section">
+                <h2>📊 System Status</h2>
+                <div class="status-grid">
+                    <div class="status-item">
+                        <p>Pump Status</p>
+                        <span class="status-value" id="pump-status">OFF</span>
+                    </div>
+                    <div class="status-item">
+                        <p>Auto Mode</p>
+                        <span class="status-value" id="auto-status">Disabled</span>
+                    </div>
+                    <div class="status-item">
+                        <p>Last Update</p>
+                        <span class="status-value" id="last-update">Just now</span>
+                    </div>
+                    <div class="status-item">
+                        <p>System Health</p>
+                        <span class="status-value" id="system-health">Good</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Info Tab -->
+        <section id="info" class="tab-content">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>📋 Problem Statement</h3>
+                    <p>Farmers face challenges with manual irrigation management, water wastage, and monitoring crop health. This system automates irrigation based on soil moisture levels and provides real-time alerts.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🎯 Objectives</h3>
+                    <ul>
+                        <li>Automatically supply water when soil is dry</li>
+                        <li>Monitor humidity and soil moisture in real-time</li>
+                        <li>Reduce water wastage and costs</li>
+                        <li>Send alerts for critical conditions</li>
+                        <li>Create a low-cost, easy-to-use system</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>✨ Advantages</h3>
+                    <ul>
+                        <li>Cost-effective and beginner-friendly</li>
+                        <li>Reduces manual labor and water consumption</li>
+                        <li>Real-time monitoring and alerts</li>
+                        <li>Easy to install and maintain</li>
+                        <li>Scalable to larger farms</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>🚀 Future Scope</h3>
+                    <ul>
+                        <li>Mobile app integration</li>
+                        <li>Weather-based irrigation adjustment</li>
+                        <li>Multi-field management</li>
+                        <li>AI-powered crop disease detection</li>
+                        <li>Cloud-based data analytics</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>🔄 Working Process</h3>
+                    <ol>
+                        <li>Sensors measure soil moisture and humidity</li>
+                        <li>Arduino processes sensor data</li>
+                        <li>System checks thresholds</li>
+                        <li>Water pump activates if soil is dry</li>
+                        <li>Alerts sent if conditions are critical</li>
+                        <li>Data displayed on dashboard</li>
+                    </ol>
+                </div>
+
+                <div class="info-card">
+                    <h3>📈 Block Diagram</h3>
+                    <div class="diagram">
+                        <div class="diagram-box">Sensors</div>
+                        <div class="diagram-arrow">→</div>
+                        <div class="diagram-box">Arduino</div>
+                        <div class="diagram-arrow">→</div>
+                        <div class="diagram-box">Pump Control</div>
+                        <div class="diagram-arrow">→</div>
+                        <div class="diagram-box">Dashboard</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components Tab -->
+        <section id="components" class="tab-content">
+            <div class="components-list">
+                <div class="component-item">
+                    <h3>🖥️ Arduino/NodeMCU</h3>
+                    <p>Microcontroller for processing sensor data and controlling the water pump. Low-cost and beginner-friendly.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>💧 Soil Moisture Sensor</h3>
+                    <p>Detects soil dryness and sends signals to Arduino. Triggers irrigation when moisture falls below threshold.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>☁️ Humidity Sensor (DHT22)</h3>
+                    <p>Measures ambient humidity and temperature. Helps optimize irrigation scheduling and monitor crop environment.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>💦 Water Pump</h3>
+                    <p>Automatically supplies water to crops. Controlled by Arduino based on sensor readings. Low power consumption.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>🔌 Power Supply</h3>
+                    <p>Provides power to Arduino, sensors, and pump. Can use batteries, solar panels, or AC adapter for sustainability.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>📱 LCD Display/App</h3>
+                    <p>Shows real-time sensor data and system status. Can be basic 16x2 LCD or web dashboard for easy monitoring.</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>🔔 Alert System</h3>
+                    <p>Sends notifications via buzzer, LED, or messages when critical conditions are detected (dry soil, high temperature).</p>
+                </div>
+
+                <div class="component-item">
+                    <h3>🌐 IoT Module</h3>
+                    <p>Optional WiFi/GSM module for remote monitoring and control. Enables cloud integration for advanced features.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
